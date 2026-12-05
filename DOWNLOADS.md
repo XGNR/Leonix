@@ -8,9 +8,9 @@ Developed by **XGNR**
 
 ## Latest Release
 
-**Version:** Not Released Yet
+**Version:** 1.0 Leonix.exe
 
-**Release Date:** Pending
+**Release Date:** 6 December
 
 **Status:** In Development
 
