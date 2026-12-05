@@ -12,9 +12,14 @@ Developed by **XGNR**
 
 **Release Date:** 6 December
 
-**Status:** In Development
+**Owner:** XGNR [Arya]
 
 ---
+## Official
+
+**instagram:** Ary.ui7
+
+**Telegram:** Arya_Rh01
 
 ## Download
 
