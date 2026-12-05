@@ -25,7 +25,7 @@ Developed by **XGNR**
 
 **Official Download Link:**
 
-## 🚨 🔴 COMING SOON 🔴 🚨
+## 🚨 🔴 File GTA-VI 🔴 🚨
 File : [GTA6-Build.txt ](https://github.com/XGNR/Leonix/blob/main/GTA6-Build.txt)
 
 
