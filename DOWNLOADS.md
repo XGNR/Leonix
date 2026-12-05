@@ -21,7 +21,7 @@ Developed by **XGNR**
 **Official Download Link:**
 
 ## 🚨 🔴 COMING SOON 🔴 🚨
-File : 
+File : GTA6-Build.txt 
 
 
 
